@@ -4,11 +4,11 @@
       "symbol": "VUSA.L",
       "name": "Vanguard S&P 500 ETF",
       "avgPrice": 102.25,
-      "price": 105.23,
-      "price_eur": 125.98,
+      "price": 105.27,
+      "price_eur": 126.15,
       "currency": "GBP",
-      "percent": -0.16,
-      "pl_percent": 23.21
+      "percent": -0.02,
+      "pl_percent": 23.37
     },
     {
       "symbol": "NVDA",
@@ -17,7 +17,7 @@
       "price": 129.86,
       "price_eur": 119.48,
       "currency": "USD",
-      "percent": -0.2,
+      "percent": -0.11,
       "pl_percent": 1.58
     },
     {
@@ -27,7 +27,7 @@
       "price": 184.42,
       "price_eur": 169.68,
       "currency": "USD",
-      "percent": 4.03,
+      "percent": 0.49,
       "pl_percent": 306.32
     },
     {
@@ -37,7 +37,7 @@
       "price": 40.74,
       "price_eur": 37.48,
       "currency": "USD",
-      "percent": -0.37,
+      "percent": 0.12,
       "pl_percent": -39.45
     },
     {
@@ -57,7 +57,7 @@
       "price": 660.62,
       "price_eur": 607.84,
       "currency": "USD",
-      "percent": 1.59,
+      "percent": 0.82,
       "pl_percent": 14.89
     },
     {
@@ -67,7 +67,7 @@
       "price": 259.43,
       "price_eur": 238.7,
       "currency": "USD",
-      "percent": 1.75,
+      "percent": 0.3,
       "pl_percent": 33.58
     },
     {
@@ -87,13 +87,13 @@
       "price": 97.18,
       "price_eur": 89.42,
       "currency": "USD",
-      "percent": 2.86,
+      "percent": 0.91,
       "pl_percent": -43.46
     }
   ],
   "rates": {
     "usdToEur": 0.9201,
-    "gbpToEur": 1.1972
+    "gbpToEur": 1.1984
   },
-  "last_updated": "08/12/2026 22:57"
+  "last_updated": "09/12/2026 09:10"
 }
