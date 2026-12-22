@@ -16,7 +16,7 @@ permalink: /roadmap/
       <span class="sec-num">01 / CREDENTIALS</span>
       <h2 class="serif-heading">Verified Certifications</h2>
       <p class="monograph-split__note">
-        Official vendor certifications in OutSystems architecture, Microsoft Azure cloud &amp; AI, C# (.NET), and GitHub governance.
+        Official vendor certifications in OutSystems architecture, Anthropic AI, Microsoft Azure cloud &amp; AI, and GitHub governance.
       </p>
     </div>
 
@@ -32,6 +32,16 @@ permalink: /roadmap/
 
       <div class="cert-grid">
         <div class="cert-item">
+          <span class="cert-item__issuer">ANTHROPIC // FOUNDATIONS</span>
+          <strong>Claude Certified Associate</strong>
+          <span class="cert-item__date">Issued Dec 2026 &middot; Exp. Dec 2027</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-item__issuer">GITHUB</span>
+          <strong>GitHub Foundations</strong>
+          <span class="cert-item__date">Issued Jun 2025</span>
+        </div>
+        <div class="cert-item">
           <span class="cert-item__issuer">MICROSOFT // AI-900</span>
           <strong>Azure AI Fundamentals</strong>
           <span class="cert-item__date">Issued Aug 2024</span>
@@ -45,11 +55,6 @@ permalink: /roadmap/
           <span class="cert-item__issuer">MICROSOFT // AZ-900</span>
           <strong>Azure Fundamentals</strong>
           <span class="cert-item__date">Issued Apr 2023</span>
-        </div>
-        <div class="cert-item">
-          <span class="cert-item__issuer">GITHUB</span>
-          <strong>GitHub Foundations</strong>
-          <span class="cert-item__date">Issued Jun 2025 &middot; Exp. Jun 2028</span>
         </div>
       </div>
     </div>
@@ -77,6 +82,39 @@ permalink: /roadmap/
       </div>
     </article>
 
+    <article class="chronicle-entry chronicle-entry--future">
+      <div class="chronicle-entry__meta">
+        <span class="chronicle-entry__date">JUN 2027</span>
+        <span class="chronicle-entry__tag">PLANNED</span>
+      </div>
+      <div class="chronicle-entry__body">
+        <h2 class="serif-title">Anthropic Certification Track (4 Remaining Credentials)</h2>
+        <p>Planned completion of the remaining four <strong>Anthropic Claude</strong> certifications to cover advanced AI engineering and production workflows.</p>
+      </div>
+    </article>
+
+    <article class="chronicle-entry">
+      <div class="chronicle-entry__meta">
+        <span class="chronicle-entry__date">DEC 2026</span>
+        <span class="chronicle-entry__tag">CREDENTIAL</span>
+      </div>
+      <div class="chronicle-entry__body">
+        <h2 class="serif-title">Anthropic: Claude Certified Associate &mdash; Foundations</h2>
+        <p>Validated applied skills in prompt design, output evaluation, integrating Claude into real development workflows, and responsible AI usage. <span class="mono-inline">(Valid through December 2027)</span></p>
+      </div>
+    </article>
+
+    <article class="chronicle-entry">
+      <div class="chronicle-entry__meta">
+        <span class="chronicle-entry__date">NOV 2026</span>
+        <span class="chronicle-entry__tag">CREDENTIAL</span>
+      </div>
+      <div class="chronicle-entry__body">
+        <h2 class="serif-title">OutSystems Associate Developer (O11 / ODC)</h2>
+        <p>Certified in OutSystems reactive and web architecture, relational data modeling, modular service layers, and enterprise lifecycle governance.</p>
+      </div>
+    </article>
+
     <article class="chronicle-entry chronicle-entry--current">
       <div class="chronicle-entry__meta">
         <span class="chronicle-entry__date">SEP 2026 &mdash; NOW</span>
@@ -101,7 +139,7 @@ permalink: /roadmap/
       </div>
       <div class="chronicle-entry__body">
         <h2 class="serif-title">GitHub Foundations Certification</h2>
-        <p>Certified in core GitHub repository governance, collaborative workflows, and CI/CD automation. <span class="mono-inline">(Valid through June 2028)</span></p>
+        <p>Certified in core GitHub repository governance, collaborative workflows, and CI/CD automation.</p>
       </div>
     </article>
 
