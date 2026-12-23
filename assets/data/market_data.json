@@ -5,95 +5,95 @@
       "name": "Vanguard S&P 500 ETF",
       "avgPrice": 102.25,
       "price": 108.09,
-      "price_eur": 129.19,
+      "price_eur": 129.11,
       "currency": "GBP",
       "percent": -0.61,
-      "pl_percent": 26.35
+      "pl_percent": 26.27
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "avgPrice": 117.62,
       "price": 134.93,
-      "price_eur": 126.04,
+      "price_eur": 126.27,
       "currency": "USD",
       "percent": -5.1,
-      "pl_percent": 7.16
+      "pl_percent": 7.35
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies",
       "avgPrice": 41.76,
       "price": 205.75,
-      "price_eur": 192.19,
+      "price_eur": 192.54,
       "currency": "USD",
       "percent": -0.57,
-      "pl_percent": 360.23
+      "pl_percent": 361.06
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk",
       "avgPrice": 61.9,
       "price": 38.77,
-      "price_eur": 36.22,
+      "price_eur": 36.28,
       "currency": "USD",
       "percent": 1.52,
-      "pl_percent": -41.49
+      "pl_percent": -41.39
     },
     {
       "symbol": "SOFI",
       "name": "SoFi Technologies",
       "avgPrice": 14.35,
       "price": 12.98,
-      "price_eur": 12.12,
+      "price_eur": 12.15,
       "currency": "USD",
       "percent": -0.76,
-      "pl_percent": -15.54
+      "pl_percent": -15.33
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "avgPrice": 529.08,
       "price": 732.04,
-      "price_eur": 683.8,
+      "price_eur": 685.04,
       "currency": "USD",
       "percent": 0.94,
-      "pl_percent": 29.24
+      "pl_percent": 29.48
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com",
       "avgPrice": 178.7,
       "price": 272.83,
-      "price_eur": 254.85,
+      "price_eur": 255.31,
       "currency": "USD",
       "percent": 1.09,
-      "pl_percent": 42.61
+      "pl_percent": 42.87
     },
     {
       "symbol": "O",
       "name": "Realty Income Corp",
       "avgPrice": 50.51,
       "price": 58.9,
-      "price_eur": 55.02,
+      "price_eur": 55.12,
       "currency": "USD",
       "percent": 1.19,
-      "pl_percent": 8.93
+      "pl_percent": 9.13
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "avgPrice": 158.16,
       "price": 118.06,
-      "price_eur": 110.28,
+      "price_eur": 110.48,
       "currency": "USD",
       "percent": -2.82,
-      "pl_percent": -30.27
+      "pl_percent": -30.15
     }
   ],
   "rates": {
-    "usdToEur": 0.9341,
-    "gbpToEur": 1.1952
+    "usdToEur": 0.9358,
+    "gbpToEur": 1.1945
   },
-  "last_updated": "22/12/2026 22:41"
+  "last_updated": "23/12/2026 04:31"
 }
