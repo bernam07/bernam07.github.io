@@ -15,85 +15,85 @@
       "name": "NVIDIA Corporation",
       "avgPrice": 117.62,
       "price": 134.85,
-      "price_eur": 127.8,
+      "price_eur": 127.89,
       "currency": "USD",
       "percent": -0.83,
-      "pl_percent": 8.65
+      "pl_percent": 8.73
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies",
       "avgPrice": 41.76,
       "price": 210.54,
-      "price_eur": 199.53,
+      "price_eur": 199.68,
       "currency": "USD",
       "percent": -1.23,
-      "pl_percent": 377.8
+      "pl_percent": 378.16
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk",
       "avgPrice": 61.9,
       "price": 39.7,
-      "price_eur": 37.62,
+      "price_eur": 37.65,
       "currency": "USD",
       "percent": 0.08,
-      "pl_percent": -39.22
+      "pl_percent": -39.18
     },
     {
       "symbol": "SOFI",
       "name": "SoFi Technologies",
       "avgPrice": 14.35,
       "price": 12.65,
-      "price_eur": 11.99,
+      "price_eur": 12.0,
       "currency": "USD",
       "percent": -0.28,
-      "pl_percent": -16.45
+      "pl_percent": -16.38
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "avgPrice": 529.08,
       "price": 703.13,
-      "price_eur": 666.36,
+      "price_eur": 666.85,
       "currency": "USD",
       "percent": -0.27,
-      "pl_percent": 25.95
+      "pl_percent": 26.04
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com",
       "avgPrice": 178.7,
       "price": 270.02,
-      "price_eur": 255.9,
+      "price_eur": 256.09,
       "currency": "USD",
       "percent": -0.69,
-      "pl_percent": 43.2
+      "pl_percent": 43.31
     },
     {
       "symbol": "O",
       "name": "Realty Income Corp",
       "avgPrice": 50.51,
       "price": 57.68,
-      "price_eur": 54.66,
+      "price_eur": 54.7,
       "currency": "USD",
       "percent": -2.4,
-      "pl_percent": 8.22
+      "pl_percent": 8.3
     },
     {
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "avgPrice": 158.16,
       "price": 111.04,
-      "price_eur": 105.23,
+      "price_eur": 105.31,
       "currency": "USD",
       "percent": -1.91,
-      "pl_percent": -33.47
+      "pl_percent": -33.42
     }
   ],
   "rates": {
-    "usdToEur": 0.9477,
+    "usdToEur": 0.9484,
     "gbpToEur": 1.2021
   },
-  "last_updated": "01/01/2027 14:24"
+  "last_updated": "01/01/2027 23:10"
 }
